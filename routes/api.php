@@ -13,6 +13,8 @@ Route::get('/user', function (Request $request) {
 Route::post('/analyze', [AIController::class, 'analyze']);
 Route::post('/chat', [ChatbotController::class, 'chat']);
 
-Route::post('/text/resum',  [TextController::class, 'analize']);
-Route::post('/text/correct', [TextController::class, 'analize']);
-Route::post('/text/traduction', [TextController::class, 'analize']);
+Route::post('/text/summarize',  [TextController::class, 'analyze']);
+Route::post('/text/correct', [TextController::class, 'analyze']);
+Route::post('/text/translate', [TextController::class, 'analyze']);
+
+Route::get('/text/history', [TextController::class, 'history']);
